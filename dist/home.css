@@ -32,3 +32,15 @@
 .photo-nav{grid-column:1;grid-row:1;align-self:stretch;justify-self:start;position:relative;z-index:2;width:14%;min-width:44px;min-height:44px;background:transparent;border:0;padding:0;cursor:pointer;appearance:none;border-radius:0}
 .photo-nav-next{justify-self:end}
 .photo-nav:focus-visible{outline:2px solid #edca6b;outline-offset:-4px;background:rgba(8,41,66,.15)}
+
+/* Restore left-aligned banner copy without cropping the full-width photograph. */
+.home-slide{background:#082942;color:#fff;align-items:center}
+.home-slide .slide-overlay{display:block;position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(90deg,rgba(4,24,52,.75),rgba(4,24,52,.25) 45%,transparent 72%);pointer-events:none}
+.home-slide .slide-copy{grid-column:1;grid-row:1;position:relative;z-index:3;display:block;width:min(1200px,88%);padding:35px 0;margin:0 auto;pointer-events:none}
+.home-slide .slide-copy .eyebrow{color:#edca6b;letter-spacing:1.6px;font-size:.8rem;margin-bottom:16px;max-width:46%}
+.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:clamp(1.7rem,3.5vw,3.2rem);line-height:1.15;letter-spacing:-1px;color:#fff;margin:0 0 20px;max-width:46%}
+.home-slide .slide-copy h1 em{color:#edca6b}
+.home-slide .slide-copy>p:not(.eyebrow){max-width:42%;color:#e0e8f4;font-size:1rem!important;margin-bottom:24px}
+.home-slide .slide-copy>.button{display:inline-flex;background:#d8b34b;color:#082942;border:0;padding:13px 20px;margin:0;pointer-events:auto;white-space:normal;font-size:.875rem}
+.home-slide .slide-copy>.button:hover{background:#edca6b}
+@media(max-width:600px){.home-slide .slide-copy{grid-row:2;padding:25px 0 30px}.home-slide .slide-overlay{display:none}.home-slide .slide-copy .eyebrow,.home-slide .slide-copy h1,.home-slide .slide-copy h2,.home-slide .slide-copy>p:not(.eyebrow){max-width:100%}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.8rem}}
