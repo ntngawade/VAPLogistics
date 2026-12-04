@@ -41,4 +41,16 @@
   track.addEventListener('scroll', updateControls, { passive: true });
   window.addEventListener('resize', updateControls);
   updateControls();
+  function fitBannerToScreen() {
+    const chrome = Array.from(document.querySelectorAll('.topbar, body > header, .service-intro'));
+    const occupied = chrome.reduce((sum, element) => sum + element.getBoundingClientRect().height, 0);
+    const available = Math.max(160, Math.min(560, window.innerHeight - occupied - 16));
+    slider.style.setProperty('--banner-height', available + 'px');
+  }
+  window.addEventListener('resize', fitBannerToScreen);
+  if ('ResizeObserver' in window) {
+    const observer = new window.ResizeObserver(fitBannerToScreen);
+    document.querySelectorAll('.topbar, body > header, .service-intro').forEach(element => observer.observe(element));
+  }
+  fitBannerToScreen();
 })();
