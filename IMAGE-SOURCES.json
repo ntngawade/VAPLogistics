@@ -1,0 +1,41 @@
+{
+  "images": [
+    {
+      "file": "dist/assets/sea-freight.webp",
+      "description": "Unbranded container ship and port at dawn",
+      "origin": "AI-generated specifically for VAP Logistics using OpenAI image generation",
+      "source_image": "exec-4a6da491-e256-441c-bdf6-9fd8124b8481.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    },
+    {
+      "file": "dist/assets/air-cargo.webp",
+      "description": "Unbranded cargo aircraft and ground loading equipment",
+      "origin": "AI-generated specifically for VAP Logistics using OpenAI image generation",
+      "source_image": "exec-cdcb03a1-faa7-44fb-b816-d48f831b33d8.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    },
+    {
+      "file": "dist/assets/container-transport.webp",
+      "description": "Unbranded container truck near a fictional port",
+      "origin": "AI-generated specifically for VAP Logistics using OpenAI image generation",
+      "source_image": "exec-c0c7d83a-008e-45da-807a-d77e55aaee80.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    },
+    {
+      "file": "dist/assets/customs-documentation.webp",
+      "description": "Generic shipping paperwork and container model",
+      "origin": "AI-generated specifically for VAP Logistics using OpenAI image generation",
+      "source_image": "exec-7ef0d70e-166e-4872-bfc6-e9b16453cfe8.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    }
+  ],
+  "logo": {
+    "file": "dist/assets/vap-logo.jpeg",
+    "origin": "Logo supplied by the user; retained unchanged.",
+    "note": "No independent rights verification performed."
+  }
+}

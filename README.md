@@ -1,6 +1,6 @@
 # VAP Logistics static website
 
-A responsive rebuild of vaplogistics.com using the supplied new logo and locally stored images from the existing website. No Wix runtime, external fonts, package installation or build step is required.
+A responsive rebuild of vaplogistics.com using the supplied new logo and original AI-generated logistics illustrations. No Wix runtime, external fonts, package installation or build step is required.
 
 ## Preview
 Open dist/index.html directly, or serve dist with any static HTTP server. The current Codex preview uses http://127.0.0.1:4173.
@@ -32,3 +32,6 @@ Business enquiries open WhatsApp to Vikram Vaje, +91 86003 33148, with the form 
 
 ## Website update — December 2026
 Eight static pages: Home, About Us, Export Services, Import Services, Customs Clearance, Shipping Services, Transportation and Contact Us. Brand: navy blue, royal blue and gold; tagline: Growing Stronger… Together! Updated office B-204 and all supplied contact and registration details. WhatsApp enquiries remain routed to Vikram at +91 86003 33148. No DNS or email settings are modified by this update.
+
+## Image sources
+All four logistics visuals were generated specifically for this website on December 4, 2026. They were not downloaded from the reference site or a stock-photo library. The supplied VAP logo is unchanged. IMAGE-SOURCES.json records provenance. AI generation does not establish exclusive copyright or provide a blanket guarantee against all third-party claims.
