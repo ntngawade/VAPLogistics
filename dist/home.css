@@ -44,3 +44,9 @@
 .home-slide .slide-copy>.button{display:inline-flex;background:#d8b34b;color:#082942;border:0;padding:13px 20px;margin:0;pointer-events:auto;white-space:normal;font-size:.875rem}
 .home-slide .slide-copy>.button:hover{background:#edca6b}
 @media(max-width:600px){.home-slide .slide-copy{grid-row:2;padding:25px 0 30px}.home-slide .slide-overlay{display:none}.home-slide .slide-copy .eyebrow,.home-slide .slide-copy h1,.home-slide .slide-copy h2,.home-slide .slide-copy>p:not(.eyebrow){max-width:100%}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.8rem}}
+
+/* Show the services introduction before the large photos on initial load. */
+.service-intro{padding-top:22px;padding-bottom:24px}
+.service-intro .eyebrow{font-size:.75rem;margin-bottom:7px;letter-spacing:1.7px}
+.service-intro h2{font-size:clamp(1.5rem,2.5vw,2rem);letter-spacing:-.6px;line-height:1.2}
+@media(max-width:760px){.service-intro{padding-top:17px;padding-bottom:19px}.service-intro h2{font-size:1.4rem}}
