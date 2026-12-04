@@ -63,3 +63,11 @@
 @media(max-height:550px){.home-slide .slide-copy>p:not(.eyebrow){display:none}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.35rem}.home-slide .slide-copy .eyebrow{margin-bottom:5px}}
 
 .footer-contact-grid a[href^="mailto:"]{overflow-wrap:anywhere}
+
+/* Blend the spare banner area with the current image rather than a flat fill. */
+.home-slide{isolation:isolate;overflow:hidden;background:#0c2439}
+.home-slide::before{content:'';position:absolute;inset:-25px;z-index:0;background-image:linear-gradient(rgba(7,23,40,.18),rgba(7,23,40,.18)),var(--slide-backdrop);background-position:center;background-size:cover;filter:blur(20px);pointer-events:none}
+.home-slide>img{position:relative;z-index:1;background:transparent}
+.home-slide .slide-overlay{z-index:2}
+.home-slide .slide-copy{z-index:5}
+.home-slide .photo-nav{z-index:4}
