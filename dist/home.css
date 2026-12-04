@@ -27,3 +27,8 @@
 .floating-whatsapp svg{width:36px;height:36px;display:block}
 .floating-whatsapp:hover{background:#0d753d;box-shadow:0 6px 20px #0004}
 @media(max-width:760px){.floating-whatsapp{width:54px;height:54px;padding:0}.floating-whatsapp svg{width:34px;height:34px}}
+
+/* Invisible pointer controls over the photograph edges; visible focus for keyboard users. */
+.photo-nav{grid-column:1;grid-row:1;align-self:stretch;justify-self:start;position:relative;z-index:2;width:14%;min-width:44px;min-height:44px;background:transparent;border:0;padding:0;cursor:pointer;appearance:none;border-radius:0}
+.photo-nav-next{justify-self:end}
+.photo-nav:focus-visible{outline:2px solid #edca6b;outline-offset:-4px;background:rgba(8,41,66,.15)}

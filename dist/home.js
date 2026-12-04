@@ -15,6 +15,15 @@
       }, 5000);
     }
   }
+  document.querySelectorAll('[data-photo-nav]').forEach(button => button.addEventListener('click', () => {
+    current = (current + (button.dataset.photoNav === 'next' ? 1 : -1) + slides.length) % slides.length;
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    // Keep keyboard focus on the equivalent control in the newly visible slide.
+    if (document.activeElement === button && button.matches(':focus-visible')) {
+      slides[current].querySelector('[data-photo-nav="' + button.dataset.photoNav + '"]').focus();
+    }
+    schedule();
+  }));
   slider.addEventListener('mouseenter', () => { hovered = true; schedule(); });
   slider.addEventListener('mouseleave', () => { hovered = false; schedule(); });
   slider.addEventListener('focusin', () => { focused = true; schedule(); });
