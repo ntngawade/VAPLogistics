@@ -63,6 +63,54 @@
       "source_image": "exec-68a5ace1-d00a-4670-9ed0-23de6206795e.png",
       "generated_on": "2026-12-04",
       "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    },
+    {
+      "file": "dist/assets/banner-sea.webp",
+      "description": "Wide sea logistics panorama, with a continuous scene behind the left-side copy",
+      "origin": "AI-generated panoramic edit of an original VAP website illustration",
+      "source_image": "exec-b562b5bd-9dc2-4dc4-9a6a-4b3770aafc23.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not VAP facilities. No third-party source photograph used."
+    },
+    {
+      "file": "dist/assets/banner-export.webp",
+      "description": "Wide export logistics panorama, with a continuous scene behind the left-side copy",
+      "origin": "AI-generated panoramic edit of an original VAP website illustration",
+      "source_image": "exec-ebc20fe9-e205-4d5a-a9c4-fe11cba81f6f.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not VAP facilities. No third-party source photograph used."
+    },
+    {
+      "file": "dist/assets/banner-transport.webp",
+      "description": "Wide transport logistics panorama, with a continuous scene behind the left-side copy",
+      "origin": "AI-generated panoramic edit of an original VAP website illustration",
+      "source_image": "exec-e062a3b4-27aa-4129-b08b-0c73fbd5cd75.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not VAP facilities. No third-party source photograph used."
+    },
+    {
+      "file": "dist/assets/banner-customs.webp",
+      "description": "Wide customs logistics panorama, with a continuous scene behind the left-side copy",
+      "origin": "AI-generated panoramic edit of an original VAP website illustration",
+      "source_image": "exec-240c6a5d-2e0d-4cf0-9d66-55cc1d6ce300.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not VAP facilities. No third-party source photograph used."
+    },
+    {
+      "file": "dist/assets/banner-import.webp",
+      "description": "Wide import logistics panorama, with a continuous scene behind the left-side copy",
+      "origin": "AI-generated panoramic edit of an original VAP website illustration",
+      "source_image": "exec-373b262b-3654-48e0-b5b2-177475e093de.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not VAP facilities. No third-party source photograph used."
+    },
+    {
+      "file": "dist/assets/banner-shipping.webp",
+      "description": "Wide shipping logistics panorama, with a continuous scene behind the left-side copy",
+      "origin": "AI-generated panoramic edit of an original VAP website illustration",
+      "source_image": "exec-bfafdfb7-c03f-4424-8ba0-b1fba1f416d8.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not VAP facilities. No third-party source photograph used."
     }
   ],
   "logo": {

@@ -82,3 +82,14 @@
 .home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:clamp(1.4rem,2.5vw,2.4rem)}
 .home-slide .photo-nav{grid-column:2;grid-row:1}
 @media(max-width:600px){.home-slide{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.home-slide>img,.home-slide .photo-nav{grid-column:1;grid-row:1}.home-slide .slide-copy{grid-column:1;grid-row:2;padding:14px 6% 18px}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.35rem}}
+
+/* One unified panoramic photo with the copy over its left side. */
+.home-slide{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr);height:min(var(--banner-height),calc(100vw / 3));min-height:0;background:#082942;align-items:center}
+.home-slide::before{display:none;background-image:none}
+.home-slide>img{grid-column:1;grid-row:1;object-fit:contain;background:#082942;width:100%;height:100%}
+.home-slide .slide-overlay{display:block;position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(4,24,52,.5),rgba(4,24,52,.12) 46%,transparent 68%)}
+.home-slide .slide-copy{grid-column:1;grid-row:1;width:min(1200px,88%);max-width:none;margin:0 auto;padding:24px 0;align-self:center;background:transparent}
+.home-slide .slide-copy .eyebrow,.home-slide .slide-copy h1,.home-slide .slide-copy h2{max-width:45%}
+.home-slide .slide-copy>p:not(.eyebrow){max-width:40%}
+.home-slide .photo-nav{grid-column:1;grid-row:1}
+@media(max-width:600px){.home-slide{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr)}.home-slide .slide-copy{grid-column:1;grid-row:1;padding:8px 0}.home-slide .slide-copy .eyebrow{font-size:.6rem;max-width:65%;margin-bottom:4px;letter-spacing:.5px}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:clamp(.875rem,3.5vw,1.3rem);max-width:65%;margin-bottom:6px;letter-spacing:-.2px}.home-slide .slide-copy>p:not(.eyebrow){display:none}.home-slide .slide-copy>.button{font-size:.65rem;padding:5px 9px}}
