@@ -12,7 +12,7 @@
       timer = window.setInterval(() => {
         current = (current + 1) % slides.length;
         slides.forEach((slide, i) => { slide.hidden = i !== current; });
-      }, 5000);
+      }, 1000);
     }
   }
   document.querySelectorAll('[data-photo-nav]').forEach(button => button.addEventListener('click', () => {
