@@ -47,6 +47,22 @@
       "source_image": "exec-6d10de31-785b-41cb-88ea-401279333dcf.png",
       "generated_on": "2026-12-04",
       "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    },
+    {
+      "file": "dist/assets/export-services.webp",
+      "description": "Export cargo loading beside an unbranded aircraft",
+      "origin": "AI-generated specifically for VAP Logistics using OpenAI image generation",
+      "source_image": "exec-4a713e14-7b83-40fc-9fad-30b5b14c80cc.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
+    },
+    {
+      "file": "dist/assets/import-services.webp",
+      "description": "Import receiving and container unloading at a fictional CFS",
+      "origin": "AI-generated specifically for VAP Logistics using OpenAI image generation",
+      "source_image": "exec-68a5ace1-d00a-4670-9ed0-23de6206795e.png",
+      "generated_on": "2026-12-04",
+      "note": "Illustrative fictional scene, not a photograph of VAP facilities or equipment. No third-party source photograph was used."
     }
   ],
   "logo": {
