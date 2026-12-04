@@ -66,7 +66,7 @@
 
 /* Blend the spare banner area with the current image rather than a flat fill. */
 .home-slide{isolation:isolate;overflow:hidden;background:#0c2439}
-.home-slide::before{content:'';position:absolute;inset:-25px;z-index:0;background-image:linear-gradient(rgba(7,23,40,.18),rgba(7,23,40,.18)),var(--slide-backdrop);background-position:center;background-size:cover;filter:blur(20px);pointer-events:none}
+.home-slide::before{content:'';position:absolute;inset:0;z-index:0;background-image:var(--slide-backdrop);background-position:center;background-size:cover;filter:none;pointer-events:none}
 .home-slide>img{position:relative;z-index:1;background:transparent}
 .home-slide .slide-overlay{z-index:2}
 .home-slide .slide-copy{z-index:5}
