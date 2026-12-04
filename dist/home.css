@@ -39,3 +39,9 @@
 .home-service-card>img,.welcome-visual>img{height:auto;object-fit:contain;aspect-ratio:auto}
 .capability-mosaic>img{height:auto;aspect-ratio:16/9;object-fit:contain;background:#082942;align-self:center}
 @media(max-width:760px){.home-slide{min-height:0}.home-slide .slide-copy{grid-template-columns:1fr;padding:20px 0;gap:0}.home-slide .slide-copy>.button{grid-column:1;grid-row:auto;justify-self:start;margin-top:16px}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.35rem}.home-slider .slider-controls{bottom:auto;padding-bottom:18px}.capability-mosaic>img{height:100%;min-height:190px}}
+
+/* Icon-only WhatsApp action, with an accessible name on the link. */
+.floating-whatsapp{display:flex;align-items:center;justify-content:center;width:58px;height:58px;padding:0;border-radius:50%;background:#128c4b;border:2px solid #fff;color:#fff;box-shadow:0 4px 16px #0003;transition:background .2s,box-shadow .2s}
+.floating-whatsapp svg{width:36px;height:36px;display:block}
+.floating-whatsapp:hover{background:#0d753d;box-shadow:0 6px 20px #0004}
+@media(max-width:760px){.floating-whatsapp{width:54px;height:54px;padding:0}.floating-whatsapp svg{width:34px;height:34px}}
