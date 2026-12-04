@@ -61,3 +61,5 @@
 .home-slide .slide-copy>p:not(.eyebrow){font-size:.9375rem!important;margin-bottom:16px}
 @media(max-width:600px){.home-slide{grid-template-rows:minmax(0,1fr) auto}.home-slide .slide-copy{padding:14px 0 18px}.home-slide .slide-copy .eyebrow{font-size:.7rem;margin-bottom:5px}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.35rem;margin-bottom:8px}.home-slide .slide-copy>p:not(.eyebrow){font-size:.875rem!important;margin-bottom:10px}.home-slide .slide-copy>.button{padding:9px 14px;font-size:.8rem}}
 @media(max-height:550px){.home-slide .slide-copy>p:not(.eyebrow){display:none}.home-slide .slide-copy h1,.home-slide .slide-copy h2{font-size:1.35rem}.home-slide .slide-copy .eyebrow{margin-bottom:5px}}
+
+.footer-contact-grid a[href^="mailto:"]{overflow-wrap:anywhere}
