@@ -4,3 +4,12 @@ body{font-size:1rem}p{font-size:1rem!important}.topbar{font-size:.8rem}.brand{wi
 @media(max-width:760px){.nav{min-height:115px}.brand{width:160px}.brand img{width:100px;height:85px;transform:none}nav{top:115px;max-width:none;font-size:1rem;max-height:calc(100dvh - 150px);overflow:auto}nav.open{gap:4px}.hero{min-height:440px}.hero-content{padding:50px 0}.feature-image{height:280px}.fields{grid-template-columns:1fr;gap:0}.topbar .wrap{gap:15px}.topbar span{letter-spacing:0}.insurance-grid{gap:25px}.footer-main{gap:20px}.service-grid{row-gap:30px}}
 
 .imagery-note{font-size:.75rem!important;color:#a9bdca;margin-top:24px;line-height:1.5}
+
+/* Full service photographs with a separate, readable text panel. */
+.hero{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);min-height:0;align-items:center}
+.hero>.hero-photo{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;height:auto;object-fit:contain}
+.hero>.hero-shade{display:none}
+.hero>.hero-content{grid-column:1;grid-row:1;width:100%;margin:0;padding:50px 35px 50px max(30px,calc((100vw - 1200px)/2))}
+.hero h1{font-size:clamp(2rem,3.1vw,3rem);letter-spacing:-1px}
+.feature-image,.about-photo img{height:auto;object-fit:contain}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}.hero>.hero-photo{grid-column:1;grid-row:1}.hero>.hero-content{grid-column:1;grid-row:2;padding:35px 6% 45px}.hero h1{font-size:clamp(2rem,5vw,3rem)}}
