@@ -6,7 +6,7 @@
 /* Photo-led banners: full-width natural images and a separate quiet caption. */
 .home-slide{display:grid;grid-template-columns:1fr;min-height:0;background:#f1f5fa;color:#102c45;align-items:start}
 .home-slide[hidden]{display:none}
-.home-slide>img{position:relative;inset:auto;grid-column:1;grid-row:1;width:100%;height:auto;max-height:62svh;object-fit:contain;display:block;background:#082942}
+.home-slide>img{position:relative;inset:auto;grid-column:1;grid-row:1;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;display:block;background:#082942}
 .home-slide .slide-overlay{display:none}
 .home-slide .slide-copy{grid-column:1;grid-row:2;width:min(1200px,88%);max-width:none;margin:0 auto;padding:27px 0 30px;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:35px;align-items:center}
 .home-slide .slide-copy .eyebrow{grid-column:1;color:#53677c;font-size:.75rem;letter-spacing:1.3px;margin:0 0 7px}
