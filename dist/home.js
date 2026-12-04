@@ -17,8 +17,10 @@
     if (!paused && !document.hidden) timer = window.setInterval(() => showSlide(current + 1), 5000);
   }
   function updateToggle() {
-    toggle.textContent = paused ? 'Play slideshow' : 'Pause slideshow';
-    toggle.setAttribute('aria-label', toggle.textContent);
+    const label = paused ? 'Play slideshow' : 'Pause slideshow';
+    toggle.setAttribute('aria-label', label);
+    toggle.setAttribute('title', label);
+    toggle.setAttribute('data-state', paused ? 'paused' : 'playing');
   }
   toggle.addEventListener('click', () => { paused = !paused; updateToggle(); schedule(); });
   // Stop rotation while a keyboard user reads or operates the banner.
